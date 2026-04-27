@@ -1,11 +1,9 @@
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Gwakisa04&show_icons=true&count_private=true)
-![GitHub Streak](https://streak-stats.demolab.com/?user=Gwakisa04)
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gwakisa04)
 # 👋 Hi, I'm Victor
 
 💻 Full-Stack Developer focused on building real-world systems
 🚀 Passionate about solving business problems with scalable tech
-📍 Based in Tanzania
+
+
 
 ---
 
@@ -15,6 +13,7 @@
 * Design systems for real businesses (rentals, management, automation)
 * Create clean APIs and efficient databases
 * Turn ideas into working products
+*
 
 ---
 
@@ -43,11 +42,13 @@
 * Docker (learning)
 * Linux
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gwakisa04)
 ---
 
 ## 📊 GitHub Stats
 
----
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Gwakisa04&show_icons=true&count_private=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Gwakisa04)
 
 ## 📌 Featured Projects
 
@@ -67,7 +68,7 @@
 
 ## 📈 Contribution Graph
 
----
+ ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Gwakisa04)
 
 ## 📫 Contact Me
 
