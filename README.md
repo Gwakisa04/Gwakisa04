@@ -13,7 +13,7 @@
 </p>
 
 - I’m currently exploring microservices architecture with Flutter and Laravel, advanced system design, and scalable backend patterns.
-- How to reach me: [eridericgeorge@gmail.com](mailto:www44victor@gmail.com)
+- How to reach me: [www44victor@gmail.com](mailto:www44victor@gmail.com)
 
 ## What I Do
 
