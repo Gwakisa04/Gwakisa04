@@ -3,7 +3,7 @@
 
 <!-- Most Used Languages Card - top, centered -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gwakisa04&layout=compact&theme=tokyonight&langs_count=6&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Gwakisa04&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
 
 <!-- Streak and Stats Cards - side by side -->
